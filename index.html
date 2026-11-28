@@ -217,6 +217,11 @@
   <div class="sec-head"><code>0x200</code><h2>Other projects</h2></div>
   <ul class="projects">
     <li class="panel">
+      <div class="p-head"><h3><a href="https://github.com/vogelzim/plc-sorting-line-codesys-factoryio">PLC sorting line ↗</a></h3><span class="badge done">Completed</span></div>
+      <p>A CODESYS SoftPLC in Structured Text controls a 3D sorting line in Factory I/O over Modbus TCP. Items are measured by a light curtain and sorted by height. It has a state machine, an emergency stop that blocks restart until reset, a cycle stop, a step watchdog with Ack/Reset, and a homing sequence that clears the line after a fault. The 3D scene is Factory I/O's built-in one; the control program and HMI are mine.</p>
+      <p class="stack">CODESYS · IEC 61131-3 ST · Factory I/O · Modbus TCP</p>
+    </li>
+    <li class="panel">
       <div class="p-head"><h3>4-channel USB data acquisition (DAQ)</h3><span class="badge wip">In progress</span></div>
       <p>Team project with a friend: an AD7606 16-bit ADC samples all channels at once, an FPGA (Tang Nano 9K) reads and buffers the samples, and an STM32 streams them to the PC over USB. The toolchains and buildable skeletons are done; the prototype stage is running now. My part so far: component selection and sourcing (MCU power variant, ADC module) and the STM32F407 test board.</p>
       <p class="stack">STM32 · C · Verilog · AD7606 · USB CDC · Rust</p>
